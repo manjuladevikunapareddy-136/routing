@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Django Google Translator</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    Enter Text:<br>
+    <textarea name="text" rows="4" cols="40"></textarea><br><br>
+
+    Select Language:
+    <select name="lang">
+        <option value="hi">Hindi</option>
+        <option value="te">Telugu</option>
+        <option value="ta">Tamil</option>
+        <option value="en">English</option>
+    </select><br><br>
+
+    <button type="submit">Translate</button>
+</form>
+
+</body>
+</html>

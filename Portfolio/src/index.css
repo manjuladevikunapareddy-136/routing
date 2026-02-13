@@ -1,0 +1,40 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f3f4f6; /* light gray */
+    color: #1f2937;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Intro Section */
+.intro h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2563eb; /* bright blue */
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: #374151; /* dark gray */
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Optional: Add animation */
+.intro h2, .intro p {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

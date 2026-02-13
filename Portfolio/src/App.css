@@ -1,0 +1,154 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* General App background */
+div {
+    scroll-behavior: smooth;
+    /* background-color: #f3f4f6; light gray */
+    color: #d8dce1;
+}
+
+/* Navbar */
+#portifolio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #1f2937;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+#heading {
+    text-align: center;
+    flex: 1;
+    font-size: 1.5rem;
+    font-weight: 600;
+  
+}
+
+#name {
+    flex: 1;
+    text-align: center;
+    font-weight: 600;
+    background-color: white;
+    padding:10px 0px;
+}
+
+#contains span {
+    margin-left: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+#contains span:hover {
+    color: #2563eb;
+}
+
+/* Section Headings */
+#skills_sec, #project_sec #heading, #contact_sec #heading {
+    text-align: center;
+    font-size: 2rem;
+    margin: 50px 0 20px 0;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+/* Skills Section */
+#Domain1, #domain2, #domain3, #Data_Visualization {
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+    font-size: 1.2rem;
+    color: #2563eb;
+}
+
+.skill1, .skill2, .skill3, .skill4, .skill5, .skill6 {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #1e40af;
+    padding: 10px 15px;
+    margin: 8px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: default;
+}
+
+.skill1:hover, .skill2:hover, .skill3:hover, .skill4:hover, .skill5:hover, .skill6:hover {
+    transform: translateY(-3px);
+}
+
+/* Projects Section */
+#project_sec {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.pro1 {
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 20px 0 10px 0;
+    color: #2563eb;
+}
+
+#project_sec div {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Contact Section */
+#contact_sec {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 25px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    background-color: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#contact_sec .contact {
+    font-size: 1.1rem;
+    margin: 15px 0;
+    color: #374151;
+}
+
+#contact_sec .contact a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#contact_sec .contact a:hover {
+    color: #1d4ed8;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    #portifolio {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #contains span {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .skill1, .skill2, .skill3, .skill4, .skill5, .skill6 {
+        width: 45%;
+        margin: 5px auto;
+    }
+}
+

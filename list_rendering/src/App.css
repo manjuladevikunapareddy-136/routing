@@ -1,0 +1,43 @@
+/* Grid container: 4 columns, more space between cards */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 30px;                             /* increased space between cards */
+  padding: 30px;
+  background-color: #f0f4f8;            /* light, soft background for contrast */
+  justify-items: center;
+}
+
+/* Individual card - bright background */
+.card {
+  background-color: #ffeaa7;            /* bright yellow */
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 250px;                      /* card width */
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Card image - full width, no cutting */
+.card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Card title */
+.card-title {
+  font-size: 1.2rem;
+  margin: 10px 0 0 0;
+  color: #333;
+  font-weight: 600;
+}
+
+

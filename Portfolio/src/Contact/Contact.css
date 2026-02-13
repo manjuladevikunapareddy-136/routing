@@ -1,0 +1,34 @@
+#contact_sec {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 25px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    background-color: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#contact_sec #heading {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1f2937;
+}
+
+.contact {
+    font-size: 1.1rem;
+    margin: 15px 0;
+    color: #374151;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.contact a:hover {
+    color: #1d4ed8;
+}

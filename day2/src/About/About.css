@@ -1,0 +1,59 @@
+.about-page {
+  padding: 70px 20px;
+  background: linear-gradient(to right, #fffaf5, #ffe8d9);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+/* Title */
+.about-title {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #2d2d2d;
+}
+
+/* Text */
+.about-text {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.about-text span {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+/* Highlights */
+.about-highlights {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.highlight {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.highlight:hover {
+  transform: translateY(-6px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .about-title {
+    font-size: 1.8rem;
+  }
+}
+

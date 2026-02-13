@@ -1,0 +1,61 @@
+#services_section {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #fff7f0, #ffe6d9);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Heading */
+#services_section h3 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #2d2d2d;
+  margin-bottom: 40px;
+}
+
+/* Common styling for all service boxes */
+#services_sec1,
+#services_sec2,
+#services_sec3,
+#services_sec4,
+#services_sec5 {
+  background: #ffffff;
+  max-width: 800px;
+  margin: 15px auto;
+  padding: 25px 30px;
+  border-radius: 15px;
+  font-size: 1rem;
+  color: #444;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+#services_sec1:hover,
+#services_sec2:hover,
+#services_sec3:hover,
+#services_sec4:hover,
+#services_sec5:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Emoji size */
+#services_section div::first-letter {
+  font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #services_section h3 {
+    font-size: 1.8rem;
+  }
+
+  #services_sec1,
+  #services_sec2,
+  #services_sec3,
+  #services_sec4,
+  #services_sec5 {
+    padding: 20px;
+    font-size: 0.95rem;
+  }
+}

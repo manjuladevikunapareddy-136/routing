@@ -1,0 +1,57 @@
+/* Section */
+#project_sec {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main heading */
+#project_sec #heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Project category headings */
+.pro1 {
+  margin-top: 35px;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2563eb; /* professional blue */
+}
+
+/* Project description blocks */
+#project_sec > div:not(.pro1):not(#heading) {
+  background: #f9fafb;
+  padding: 18px 22px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  color: #374151;
+  line-height: 1.6;
+  border: 1px solid #e5e7eb;
+}
+
+/* Emphasize project title inside description */
+#project_sec > div:not(.pro1):not(#heading)::first-line {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  #project_sec {
+    margin: 60px auto;
+  }
+
+  #project_sec #heading {
+    font-size: 1.6rem;
+  }
+
+  .pro1 {
+    font-size: 1.05rem;
+  }
+}

@@ -1,0 +1,29 @@
+#nav{
+    background-color: rgb(178, 198, 201);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0px 3rem;
+
+}
+#nav_links{
+    display: flex;
+    gap: 30px;
+}
+#nav_links>span{
+   outline: none;
+   border: none;
+   background-color: rgb(240, 197, 156);
+   border-radius: 3px;
+   padding: 0.4rem 1.4rem;
+   box-shadow: 2px 5px 5px black;
+}
+#nav>h2{
+    background-color: rgb(101, 109, 145) ;
+    outline: none;
+    border: none;
+    box-shadow: 2px 5px 5px rgb(0, 0, 0);
+    border-radius:3px ;
+    padding: 5px 10px;
+    color: white;
+}
