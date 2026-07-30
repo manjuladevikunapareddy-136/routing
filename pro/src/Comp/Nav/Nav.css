@@ -1,0 +1,72 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+
+    /* Hue gradient using HSL */
+    background: linear-gradient(
+        90deg,
+        hsl(280, 80%, 55%),
+        hsl(320, 80%, 55%),
+        hsl(20, 90%, 60%)
+    );
+
+    color: white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Nav links container */
+.navlinks {
+    display: flex;
+    gap: 35px;
+}
+
+/* Links */
+.navlinks a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease-in-out;
+}
+
+/* Hover underline animation */
+.navlinks a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    left: 0;
+    bottom: -5px;
+    background: white;
+    transition: 0.3s ease;
+}
+
+.navlinks a:hover::after {
+    width: 100%;
+}
+
+/* Hover glow */
+.navlinks a:hover {
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+
+

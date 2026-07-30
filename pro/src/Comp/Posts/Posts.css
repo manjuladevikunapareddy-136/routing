@@ -1,0 +1,30 @@
+.posts-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.categories {
+  margin-bottom: 20px;
+}
+
+.cat-btn {
+  margin: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.cards {
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+}
